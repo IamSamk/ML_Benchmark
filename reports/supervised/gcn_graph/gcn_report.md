@@ -1,8 +1,8 @@
-# GCN Benchmark Report (FlowBench Datasets)
+# GCN Benchmark Report (Workflow Datasets)
 
 ## Experiment Summary
 - **Model:** Graph Convolutional Network (GCN)
-- **Datasets:** All 12 FlowBench datasets (graph structure + tabular features)
+- **Datasets:** All 12 workflow datasets (graph structure + tabular features)
 - **Metrics:** Accuracy, F1-score, ROC-AUC
 - **Plots:** ROC curves, performance comparison, training loss, confusion matrices
 - **Date:** [Fill in date]
@@ -28,11 +28,6 @@
 - **Performance Comparison:** ![Performance Comparison](../results_gcn/performance_comparison.png)
 - **Training Loss Comparison:** ![Training Loss](../results_gcn/training_loss_comparison.png)
 - **Confusion Matrices:** ![Confusion Matrices](../results_gcn/all_confusion_matrices.png)
-
-## Comparison to FlowBench Paper
-- GCN performance is generally lower than Random Forest and the results reported in the FlowBench paper, especially in terms of F1-score and ROC-AUC for highly imbalanced datasets.
-- The GCN model struggles to identify anomalies, often predicting the majority class, as reflected in the low F1-scores.
-- Some datasets (e.g., `pycbc_inference`) show better GCN performance, but overall, the model may require further tuning or advanced techniques (e.g., class balancing, deeper architectures).
 
 ## Interpretation
 - **Strengths:**

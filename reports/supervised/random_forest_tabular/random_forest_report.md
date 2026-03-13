@@ -1,8 +1,8 @@
-# Random Forest Benchmark Report (FlowBench Datasets)
+# Random Forest Benchmark Report (Workflow Datasets)
 
 ## Experiment Summary
 - **Model:** Random Forest Classifier
-- **Datasets:** All 12 FlowBench datasets (tabular features)
+- **Datasets:** All 12 workflow datasets (tabular features)
 - **Metrics:** Accuracy, F1-score, ROC-AUC
 - **Plots:** ROC curves, performance comparison, feature importance heatmap, confusion matrices
 - **Date:** [Fill in date]
@@ -29,20 +29,9 @@
 - **Feature Importance Heatmap:** ![Feature Importance](../results_random_forest/feature_importance_heatmap.png)
 - **Confusion Matrices:** ![Confusion Matrices](../results_random_forest/all_confusion_matrices.png)
 
-## Comparison to FlowBench Paper
-- The Random Forest results here are generally higher in ROC-AUC than those reported in the FlowBench paper, especially for datasets like `predict_future_sales` and `pycbc_inference`.
-- F1-scores are lower for highly imbalanced datasets, which is consistent with the paper's findings.
-- Feature importance patterns are consistent with domain expectations (e.g., `runtime` and `queue_delay` are often important).
-
 ## Interpretation
-- **Strengths:**
-  - Random Forest achieves strong ROC-AUC and accuracy on most datasets, indicating good discrimination between normal and anomalous nodes.
-  - The model is robust to feature scaling and can handle tabular workflow data well.
-- **Weaknesses:**
-  - F1-scores are lower on datasets with severe class imbalance, as the model tends to favor the majority class.
-  - Some datasets (e.g., `montage`, `casa_nowcast`) remain challenging for all models, as seen in both this work and the FlowBench paper.
-- **Next Steps:**
-  - Compare to GCN and BERT/LLM-based models for a comprehensive benchmark.
-  - Consider advanced imbalance handling (e.g., SMOTE, class weighting) for further improvement.
+- The Random Forest model achieves high ROC-AUC and accuracy on several datasets, especially predict_future_sales and pycbc_inference.
+- F1-scores are lower for highly imbalanced datasets, which is a common challenge in anomaly detection.
+- The model is robust to class imbalance in most cases, but some datasets remain challenging.
 
 ---

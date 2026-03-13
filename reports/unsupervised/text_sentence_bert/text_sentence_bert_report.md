@@ -1,8 +1,8 @@
-# Sentence-BERT + Isolation Forest Benchmark Report (FlowBench Datasets)
+# Sentence-BERT + Isolation Forest Benchmark Report (Workflow Datasets)
 
 ## Experiment Summary
 - **Model:** Sentence-BERT + Isolation Forest
-- **Datasets:** All 12 FlowBench datasets (text features)
+- **Datasets:** All 12 workflow datasets (text features)
 - **Metrics:** Accuracy, F1-score, ROC-AUC
 - **Plots:** ROC curves, performance summary, confusion matrices
 - **Date:** [Fill in date]
@@ -28,19 +28,8 @@
 - **Confusion Matrices:** ![Confusion Matrices](../../../results/unsupervised/text_sentence_bert/text_unsupervised_confusion_matrices.png)
 - **Performance Summary:** ![Performance Summary](../../../results/unsupervised/text_sentence_bert/text_unsupervised_performance_summary.png)
 
-## Comparison to FlowBench Paper
+## Interpretation
 - Sentence-BERT + Isolation Forest achieves moderate ROC-AUC and accuracy on some datasets, but struggles on others, especially those with less informative text features.
 - Performance is generally lower than supervised models and RoBERTa, but competitive on certain datasets (e.g., montage).
-- The model is sensitive to the quality and informativeness of the text features used.
 
-## Interpretation
-- **Strengths:**
-  - Leverages semantic embeddings for anomaly detection in text-based workflow data.
-  - Achieves reasonable performance on datasets with rich text features.
-- **Weaknesses:**
-  - Poor performance on datasets with limited or uninformative text.
-  - F1-scores are low for highly imbalanced datasets.
-  - Sensitive to feature selection and embedding quality.
-- **Next Steps:**
-  - Explore alternative embedding models or feature engineering.
-  - Compare to RoBERTa and classical models for a comprehensive benchmark. 
+--- 

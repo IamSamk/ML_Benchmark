@@ -1,8 +1,8 @@
-# RoBERTa Benchmark Report (FlowBench Datasets)
+# RoBERTa Benchmark Report (Workflow Datasets)
 
 ## Experiment Summary
 - **Model:** RoBERTa Text Classifier
-- **Datasets:** All 12 FlowBench datasets (text features)
+- **Datasets:** All 12 workflow datasets (text features)
 - **Metrics:** Accuracy, F1-score, ROC-AUC
 - **Plots:** ROC curves, performance comparison, confusion matrices
 - **Date:** [Fill in date]
@@ -28,19 +28,9 @@
 - **All ROC Curves:** ![All ROC Curves](../../../results/supervised/roberta_text/all_roc_curves.png)
 - **Confusion Matrices:** ![Confusion Matrices](../../../results/supervised/roberta_text/all_confusion_matrices.png)
 
-## Comparison to FlowBench Paper
+## Interpretation
 - RoBERTa achieves near-perfect accuracy and F1-score on several datasets, outperforming traditional models on text-based anomaly detection.
 - ROC-AUC is perfect (1.0) for many datasets, indicating excellent discrimination, but is lower for some (e.g., casa_nowcast, casa_wind_speed, variant_calling).
 - The model is robust to class imbalance in most cases, but some datasets remain challenging.
 
-## Interpretation
-- **Strengths:**
-  - RoBERTa leverages powerful language representations, excelling on text-rich workflow datasets.
-  - Achieves high accuracy and F1-score, especially on genomics and EHT datasets.
-  - Outperforms classical models on text anomaly detection tasks.
-- **Weaknesses:**
-  - Performance drops on datasets with less informative text or more subtle anomalies (e.g., casa_nowcast).
-  - May require further tuning or domain-specific pretraining for optimal results on all datasets.
-- **Next Steps:**
-  - Explore ensemble approaches or domain-adapted language models.
-  - Compare to Sentence-BERT and classical models for a comprehensive benchmark. 
+--- 

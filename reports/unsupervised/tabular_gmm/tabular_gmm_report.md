@@ -1,8 +1,8 @@
-# Gaussian Mixture Model (GMM) Benchmark Report (FlowBench Datasets)
+# Gaussian Mixture Model (GMM) Benchmark Report (Workflow Datasets)
 
 ## Experiment Summary
 - **Model:** Gaussian Mixture Model (GMM)
-- **Datasets:** All 12 FlowBench datasets (tabular features)
+- **Datasets:** All 12 workflow datasets (tabular features)
 - **Metrics:** Accuracy, F1-score, ROC-AUC
 - **Plots:** ROC curves, performance heatmap, confusion matrices
 - **Date:** [Fill in date]
@@ -28,18 +28,9 @@
 - **Performance Heatmap:** ![Performance Heatmap](../../../results/unsupervised/tabular_gmm/gmm_performance_heatmap.png)
 - **Confusion Matrices:** ![Confusion Matrices](../../../results/unsupervised/tabular_gmm/gmm_all_confusion_matrices.png)
 
-## Comparison to FlowBench Paper
+## Interpretation
 - GMM achieves high ROC-AUC and accuracy on several datasets, especially eht_smili and eht_difmap, but struggles on others (e.g., casa_nowcast, variant_calling).
 - F1-scores are generally lower than supervised models, reflecting the challenge of unsupervised anomaly detection.
 - The model is sensitive to class imbalance and the distribution of tabular features.
 
-## Interpretation
-- **Strengths:**
-  - GMM can identify anomalies in tabular workflow data without supervision.
-  - Achieves strong performance on some datasets, especially those with clear feature separation.
-- **Weaknesses:**
-  - F1-scores are low for highly imbalanced or complex datasets.
-  - Model performance is sensitive to feature scaling and initialization.
-- **Next Steps:**
-  - Explore advanced unsupervised models or feature engineering.
-  - Compare to Random Forest and GAE for a comprehensive benchmark. 
+--- 
